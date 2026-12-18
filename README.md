@@ -35,7 +35,7 @@ Figma
 ## CODE:
 
 # PROJECT 1
-`
+
 <!DOCTYPE html>
 <html>
 <head>
