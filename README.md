@@ -35,7 +35,7 @@ Figma
 ## CODE:
 
 # PROJECT 1
-```
+`
 <!DOCTYPE html>
 <html>
 <head>
@@ -109,10 +109,9 @@ Figma
 
 
 ````
-```
 #PROJECT 2
-
 ````
+
 <!DOCTYPE html>
 <html>
 <head>
@@ -240,6 +239,7 @@ Figma
 
 
 ## OUTPUT:
+````
 <img width="1183" height="677" alt="Screenshot 2026-12-18 125808" src="https://github.com/user-attachments/assets/503ca6fa-381d-490a-b109-77fb6d3b1de0" />
 
 
